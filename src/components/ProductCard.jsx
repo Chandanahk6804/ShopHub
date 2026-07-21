@@ -7,7 +7,7 @@ export default function ProductCard ({product}) {
          <p>{product.name}</p>
          <p>{product.price}</p>
          <div>
-             <Link>View Details</Link>
+             <Link to={`/products/${product.id}`}>View Details</Link>
              <button>Add to Cart</button>
          </div>
      </div>
