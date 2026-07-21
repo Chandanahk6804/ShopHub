@@ -5,9 +5,11 @@ import Home from './pages/Home'
 import Checkout from './pages/Checkout'
 import Auth from './pages/Auth'
 import Navbar from './components/Navbar'
+import AuthProvider from './context/AuthContext'
 
 function App() {
   return (
+    <AuthProvider>
     <div>
       <Navbar/>
       <Routes>
@@ -16,6 +18,7 @@ function App() {
         <Route path='/auth' element={<Auth/>}/>
       </Routes>
     </div>
+    </AuthProvider>
   )
 }
 
